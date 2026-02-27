@@ -24,6 +24,15 @@ You can follow development on our [Discord server](https://moonlight-stream.org/
 * In moonlight-android/, create a file called ‘local.properties’. Add an ‘ndk.dir=’ property to the local.properties file and set it equal to your NDK directory.
 * Build the APK using Android Studio or gradle
 
+## Flutter Shell (Work In Progress)
+This repository now also includes a Flutter UI shell under `flutter-shell/`.
+
+The current approach is:
+* Flutter handles non-stream UI (onboarding, host list UX, settings).
+* Native Moonlight keeps stream session, touch/gamepad input, and media pipeline.
+
+See `flutter-shell/README.md` for run steps and the bridge contract.
+
 ## Authors
 
 * [Cameron Gutman](https://github.com/cgutman)  
